@@ -11,10 +11,10 @@ W pliku settings.py w głównym projekcie modyfikujemy 👍
 *     }
 
 * Komendy w django : pip install psycopg2 - Adapter do łaczenia
-* manage.py makemigrations - z modelu tworzy tabele
-
-* python manage.py sqlmigrate Str_2_main 0001
-
+* manage.py makemigrations - z modelu tworzy migarcje
+* manage.py migeate
+* python manage.py sqlmigrate [nazwa aplikacji ] [0001]
+# W trakcie zmiany modelu dołączenia klucza wystąpił błąd który rozwiązałem za pomocą komendy :
 * python manage.py migrate --fake APPNAME zero
 * This will make your migration to fake. Now you can run the migrate script
 
